@@ -51,6 +51,9 @@ install -D -m 0644 %{SOURCE1} %{buildroot}%{isodir}/pxvirt-virtio-win.iso
 %{isodir}/pxvirt-virtio-win.iso
 
 %changelog
+* Mon Dec 28 2026 Lierfang Support Team <itsupport@lierfang.com> - 0.1.302-3
+- update qemu-ga to 11.2.0-1
+
 * Mon Nov 09 2026 Lierfang Support Team <itsupport@lierfang.com> - 0.1.302-2
 - update qemu-ga to 11.1.3-1
 
